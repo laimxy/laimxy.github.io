@@ -1,6 +1,26 @@
 [
   {
     "year": 2026,
+    "title": "WikiSetRisk: Bounded Graph-Aware Evidence-Set Refinement for LLM-Compiled Wikis",
+    "authors": "Xingyu Chen, Shuming Zhang, Shuhan Zhang, Guangyu Wu, Yongxuan Lai",
+    "url": "https://openreview.net/revisions?id=nHSzQfyP0U",
+    "status": "accepted",
+    "venue": "41st AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted",
+    "note_en": "Accepted in 2026; forthcoming at AAAI 2027. Not yet formally published.",
+    "note_zh": "2026 年录用，将发表于 AAAI 2027；尚未正式出版。"
+  },
+  {
+    "year": 2026,
+    "title": "SGViG: A Linear-Complexity Vision GNN Backbone with Self-Guided Graph Construction and Multi-Subgraph Decomposition",
+    "authors": "Tanzhe Li, Caoshuo Li, Yongxuan Lai, Guodong Guo, Lixiong Liu, David Doermann, Taisong Jin",
+    "url": "https://openreview.net/forum?id=0Fqp5DArKe",
+    "status": "accepted",
+    "venue": "41st AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted",
+    "note_en": "Accepted in 2026; forthcoming at AAAI 2027. Not yet formally published.",
+    "note_zh": "2026 年录用，将发表于 AAAI 2027；尚未正式出版。"
+  },
+  {
+    "year": 2026,
     "title": "L2DiffM: LLM-Guided Variational Expert Diffusion for Target-Aware 3D Molecular Generation",
     "authors": "Jiahao Liu, Yongxuan Lai, Jie Xia, Fan Yang",
     "venue": "IEEE Journal of Biomedical and Health Informatics · Early Access, pp. 1–13 (2026)",
